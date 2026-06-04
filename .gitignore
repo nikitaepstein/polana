@@ -1,0 +1,12 @@
+node_modules/
+package-lock.json
+package.json
+diag.js
+diag_prods.js
+diag_main.js
+syntax_check.js
+syntax_final.js
+*.cjs
+*.mjs
+verify_*.png
+.claude/
